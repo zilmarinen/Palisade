@@ -7,6 +7,7 @@
 
 import Bivouac
 import Deltille
+import Palisade
 import SceneKit
 import SwiftUI
 
@@ -51,15 +52,15 @@ struct AppView: View {
     
     @ViewBuilder
     var toolbar: some View {
-        Text("Toolbar")
-//        Picker("Stoop",
-//               selection: $viewModel.stoop) {
-//            
-//            ForEach(Stoop.allCases, id: \.self) { stoop in
-//                
-//                Text(stoop.id)
-//                    .id(stoop)
-//            }
-//        }
+        
+        Picker("Rampart",
+               selection: $viewModel.rampart) {
+            
+            ForEach(Rampart.allCases, id: \.self) { rampart in
+                
+                Text(rampart.id)
+                    .id(rampart)
+            }
+        }
     }
 }
